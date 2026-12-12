@@ -55,8 +55,8 @@ socialCards[1].querySelectorAll('.metric span').forEach((x,i)=>x.textContent=['v
 social.querySelector('.case').textContent='These results show account growth and content reach over a 90-day period, based on the platforms’ analytics screenshots.';
 
 const client=q('#client-projects');
-client.querySelector('.eyebrow').textContent='Client work';
-client.querySelector('h2').textContent='Commercial Projects';
+client.querySelector('.eyebrow').textContent='Selected Work';
+client.querySelector('h2').textContent='Projects';
 const clientCards=client.querySelectorAll('.card');
 clientCards[0].querySelector('.eyebrow').textContent='Titan Auto';
 clientCards[0].querySelector('h3').textContent='Promotional Content Creation';
