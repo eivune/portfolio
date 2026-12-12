@@ -59,10 +59,10 @@ client.querySelector('.eyebrow').textContent='Client work';
 client.querySelector('h2').textContent='Commercial Projects';
 const clientCards=client.querySelectorAll('.card');
 clientCards[0].querySelector('.eyebrow').textContent='Titan Auto · Commercial content';
-clientCards[0].querySelector('h3').textContent='Promotional videos';
+clientCards[0].querySelector('h3').textContent='Promotional Content Creation';
 clientCards[0].querySelector('p').textContent='Completed commissioned work for Titan Auto, including filming and editing videos and creating promotional content to present the company’s services and offers.';
 clientCards[1].querySelector('.eyebrow').textContent='Private clients · Video production';
-clientCards[1].querySelector('h3').textContent='Custom video projects';
+clientCards[1].querySelector('h3').textContent='Video Services for Private Clients';
 clientCards[1].querySelector('p').textContent='Also completed private video commissions for individual clients, filming and editing videos based on their needs and project briefs.';
 
 const auto=q('#darbai');
