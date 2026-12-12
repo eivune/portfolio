@@ -42,12 +42,38 @@ kp[1].textContent='I developed the creative idea, wrote the script and copy, fil
 kp[2].innerHTML='The final video was adapted for Social Media and the collaboration continued afterwards with filming, video editing and copywriting. That season, the campaign helped attract <strong>23 new students and people interested in learning kitesurfing</strong>.';
 cards[1].querySelector('.metric span').textContent='Watch Reel ↗';
 
+const social=q('#social-results');
+social.querySelector('.eyebrow').textContent='90-day results';
+social.querySelector('h2').textContent='Social Media Growth';
+const socialCards=social.querySelectorAll('.card');
+socialCards[0].querySelector('.eyebrow').textContent='Instagram · Last 90 days';
+socialCards[0].querySelector('h3').textContent='Instagram Analytics';
+socialCards[0].querySelectorAll('.metric span').forEach((x,i)=>x.textContent=['views','followers','net new followers'][i]);
+socialCards[1].querySelector('.eyebrow').textContent='Facebook · Last 90 days';
+socialCards[1].querySelector('h3').textContent='Facebook Analytics';
+socialCards[1].querySelectorAll('.metric span').forEach((x,i)=>x.textContent=['views','engagement','audience'][i]);
+social.querySelector('.case').textContent='These results show account growth and content reach over a 90-day period, based on the platforms’ analytics screenshots.';
+
+const client=q('#client-projects');
+client.querySelector('.eyebrow').textContent='Client work';
+client.querySelector('h2').textContent='Client Projects';
+const clientCards=client.querySelectorAll('.card');
+clientCards[0].querySelector('.eyebrow').textContent='Titan Auto · Commercial content';
+clientCards[0].querySelector('h3').textContent='Promotional videos';
+clientCards[0].querySelector('p').textContent='Completed commissioned work for Titan Auto, including filming and editing videos and creating promotional content to present the company’s services and offers.';
+clientCards[1].querySelector('.eyebrow').textContent='Private clients · Video production';
+clientCards[1].querySelector('h3').textContent='Custom video projects';
+clientCards[1].querySelector('p').textContent='Also completed private video commissions for individual clients, filming and editing videos based on their needs and project briefs.';
+
+const auto=q('#darbai');
+auto.querySelectorAll('.metrics .metric span').forEach(x=>x.textContent='Watch Reel ↗');
+
 const sections=qa('section');
 const ec=[...sections].find(x=>x.querySelector('h2')&&x.querySelector('h2').textContent.includes('E-commerce'));
 ec.querySelector('.eyebrow').textContent='E-commerce · Shopify · Meta Ads · Social Media';
 ec.querySelector('h2').textContent='E-commerce Marketing & Social Media';
 const ep=ec.querySelectorAll('.case');
-ep[0].innerHTML='<strong>E-commerce</strong> — I worked across marketing strategy, audience understanding and content production: selecting the visual direction, creating Reels, filming, editing, writing scripts and copy, photographing products, writing product descriptions and managing content across Instagram and Facebook.';
+ep[0].innerHTML='<strong>E-commerce</strong> — I have built and managed <strong>three Shopify stores</strong>. My work included store content, product uploads and presentation, photography, product descriptions, visual merchandising and marketing activities. I also planned communication and created content for Instagram and Facebook.';
 ep[1].innerHTML='I also worked with <strong>Shopify</strong> store management, product presentation and Meta Ads. The content was created not only for reach, but to attract potential customers and support brand growth. Around <strong>16%</strong> of the content audience consisted of potential customers.';
 ep[2].innerHTML='During the analysed period, the content generated <strong>171.7M</strong> views and reached <strong>46.9M</strong> people — showing how consistent social content can contribute to both visibility and business growth.';
 ec.querySelectorAll('.metric span').forEach((x,i)=>x.textContent=['views','people reached','interactions','Instagram views'][i]);
