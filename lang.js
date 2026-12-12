@@ -56,7 +56,7 @@ social.querySelector('.case').textContent='These results show account growth and
 
 const client=q('#client-projects');
 client.querySelector('.eyebrow').textContent='Client work';
-client.querySelector('h2').textContent='Client Projects';
+client.querySelector('h2').textContent='Commercial Projects';
 const clientCards=client.querySelectorAll('.card');
 clientCards[0].querySelector('.eyebrow').textContent='Titan Auto · Commercial content';
 clientCards[0].querySelector('h3').textContent='Promotional videos';
