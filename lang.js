@@ -28,7 +28,7 @@ d.querySelector('.project-copy h3').textContent='Short-form content built around
 d.querySelector('.project-copy p').textContent='I create automotive content from concept to final Reel — developing ideas, filming, editing, writing hooks and captions, and adapting content for Social Media. The focus is on creating videos that feel native to the platform, hold attention and have the potential to reach a wide audience.';
 d.querySelector('.project-copy .red').textContent='WATCH REEL ↗';
 
-const cards=qa('.card');
+const cards=q('#social-results').previousElementSibling.querySelectorAll('.card');
 cards[0].querySelector('.eyebrow').textContent='Heetrood · Social Media Growth';
 cards[0].querySelector('h3').textContent='Heetrood';
 cards[0].querySelector('p').innerHTML='The Heetrood account started from <strong>0</strong>. I analysed the automotive community and target audience, including interests, behaviour and content needs, then developed a content direction and created and published content around those insights. In <strong>2 months</strong>, the account grew from <strong>0 to 4,628 followers</strong>.';
