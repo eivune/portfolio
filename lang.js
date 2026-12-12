@@ -10,7 +10,7 @@ const nav=qa('.menu a');
 ['Work','About','Skills','Contact'].forEach((x,i)=>nav[i].textContent=x);
 q('nav .btn').textContent='CONTACT ↗';
 
-q('.hero h1').textContent='Content that gets attention — and has a purpose.';
+q('.hero h1').textContent='Content that gets attention and has a purpose.';
 q('.hero .red').textContent='VIEW MY WORK ↓';
 
 const about=q('#apie');
@@ -56,14 +56,14 @@ social.querySelector('.case').textContent='These results show account growth and
 
 const client=q('#client-projects');
 client.querySelector('.eyebrow').textContent='Selected Work';
-client.querySelector('h2').textContent='Projects';
+client.querySelector('h2').textContent='Client Projects';
 const clientCards=client.querySelectorAll('.card');
-clientCards[0].querySelector('.eyebrow').textContent='Titan Auto';
-clientCards[0].querySelector('h3').textContent='Promotional Content Creation';
-clientCards[0].querySelector('p').textContent='Completed commissioned work for Titan Auto, including filming and editing videos and creating promotional content to present the company’s services and offers.';
-clientCards[1].querySelector('.eyebrow').textContent='Private Clients';
-clientCards[1].querySelector('h3').textContent='Video Services for Private Clients';
-clientCards[1].querySelector('p').textContent='Also completed private video commissions for individual clients, filming and editing videos based on their needs and project briefs.';
+clientCards[0].querySelector('.eyebrow').textContent='Titan Auto · Promotional Content';
+clientCards[0].querySelector('h3').textContent='Promotional Videos';
+clientCards[0].querySelector('p').textContent='Produced promotional videos for Titan Auto, handling filming and editing to showcase the company’s services and offers.';
+clientCards[1].querySelector('.eyebrow').textContent='Private Clients · Video Production';
+clientCards[1].querySelector('h3').textContent='Custom Video Projects';
+clientCards[1].querySelector('p').textContent='Created video content for private clients, handling filming and editing to deliver videos tailored to each client’s needs and brief.';
 
 const auto=q('#darbai');
 auto.querySelectorAll('.metrics .metric span').forEach(x=>x.textContent='Watch Reel ↗');
